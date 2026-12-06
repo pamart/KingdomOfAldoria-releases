@@ -18,5 +18,3 @@ Dernière version : page [Releases](https://github.com/pamart/KingdomOfAldoria-r
 
 Le jeu se joue en ligne : au premier lancement, il télécharge ses ressources (environ 40 Mo)
 et les garde ensuite sur l'appareil ; seules les nouveautés sont téléchargées par la suite.
-
-Version alpha : la progression peut être remise à zéro.
